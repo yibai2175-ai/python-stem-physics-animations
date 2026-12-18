@@ -14,8 +14,8 @@ Equation-accurate **1080p scientific animations** (`16:9` widescreen & `9:16` Sh
 ## Engineering Guides & Live Browser Sandbox
 
 - **Try the Interactive Browser Lab (`/lab`):** Test **Photonic Time-Reflection**, **Joukowsky Airfoil Lift**, **Shifted Extrema & Conic Chords**, and **8×8 2D Cosine Basis** at 60fps, toggle **Dark Cinema ↔ Lecture Paper**, export 1080p PNGs, or run the **8-Check Physics LaTeX Drift Linter** in 30 seconds at **[actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)**.
-- **Guide 01 — Zero-TeXLive 1080p Rendering Architecture:** [`docs/guides/02_broadcast_physics_animations_in_pure_python_without_texlive.md`](docs/guides/02_broadcast_physics_animations_in_pure_python_without_texlive.md) — `mathtext.fontset="cm"`, two-stage Gaussian neon bloom, Dark↔Paper split wipes, and raw RGBA piping into `ffmpeg`.
-- **Guide 02 — Catching LLM Physics Hallucinations:** [`docs/guides/03_catching_llm_physics_hallucinations_with_sympy_symbolic_residuals.md`](docs/guides/03_catching_llm_physics_hallucinations_with_sympy_symbolic_residuals.md) — deterministic LaTeX symbol-drift linting, SymPy symbolic residual zeroing (`||R|| = 0`), and gauge-invariant SSH winding & FHS Chern verification.
+- **Guide 01 — Zero-TeXLive 1080p Rendering Architecture:** [`docs/guides/02_broadcast_physics_animations_in_pure_python_without_texlive.md`](docs/guides/02_broadcast_physics_animations_in_pure_python_without_texlive.md) · **[Read on Dev.to](https://dev.to/yibai2175/broadcast-grade-physics-animations-in-pure-python-without-texlive-bloom-computer-modern-32p7)** — `mathtext.fontset="cm"`, two-stage Gaussian neon bloom, Dark↔Paper split wipes, and raw RGBA piping into `ffmpeg`.
+- **Guide 02 — Catching LLM Physics Hallucinations:** [`docs/guides/03_catching_llm_physics_hallucinations_with_sympy_symbolic_residuals.md`](docs/guides/03_catching_llm_physics_hallucinations_with_sympy_symbolic_residuals.md) · **[Read on Dev.to](https://dev.to/yibai2175/catching-llm-physics-hallucinations-with-sympy-symbolic-residuals-and-deterministic-latex-linting-3oaa)** — deterministic LaTeX symbol-drift linting, SymPy symbolic residual zeroing (`||R|| = 0`), and gauge-invariant SSH winding & FHS Chern verification.
 
 ---
 
@@ -75,10 +75,11 @@ Experiment live at 60fps or audit LaTeX manuscripts free: **https://actionbridge
 
 ---
 
-## Companion Repositories
+## Companion Repositories & Tutorials
 
-- **Visual Algorithms & 8×8 2D DCT Python Teasers (Pack 03 `$14 w/ ALGO14`):** [`yibai2175-ai/visual-algorithms-python`](https://github.com/yibai2175-ai/visual-algorithms-python)
-- **ActionBridge MCP Linter, Interactive Lab & OAuth 2.1 Migration Workbench:** [`yibai2175-ai/actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp)
+- **Visual Algorithms & 8×8 2D DCT Python Teasers (Pack 03 `$14 w/ ALGO14`):** [`yibai2175-ai/visual-algorithms-python`](https://github.com/yibai2175-ai/visual-algorithms-python) · [Dev.to Guide](https://dev.to/yibai2175/jpeg-64-wave-2d-dct-prng-spectral-artifacts-and-180-degree-shutter-motion-blur-from-scratch-in-41om)
+- **ActionBridge MCP Linter, Interactive Lab & OAuth 2.1 Migration Workbench:** [`yibai2175-ai/actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) · [Dev.to Guide](https://dev.to/yibai2175/migrating-retired-custom-gpts-and-gemini-gems-to-oauth-21-remote-mcp-servers-and-byok-portals-2oc5)
+- **All Engineering Deep-Dives on Dev.to:** https://dev.to/yibai2175
 
 ---
 
