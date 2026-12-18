@@ -10,6 +10,21 @@ Equation-accurate **1080p scientific animations** (`16:9` widescreen & `9:16` Sh
 
 ---
 
+## 1080p Broadcast Showreel — 4 Featured Scenes
+
+Rendered at native `1920×1080` (`30 fps`, pure Python `NumPy` / `SciPy` / `Matplotlib` / `SymPy` / `Pillow` with Computer Modern `mathtext`, zero TeXLive setup) — watch the full **15.6s H.264 showreel** on the **[Live 1080p Video Showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)**:
+
+1. **Photonic Time-Reflection** — Electric field wavepacket splitting across a temporal refractive-index boundary (`n₁ → n₂`), paired with a 2D `(x, t)` worldline cone and `k`-conserving `ω(k)` dispersion jump.
+2. **2D Brillouin & Hofstadter Butterfly** — Square-lattice tight-binding iso-energy Fermi contours sweeping across the Van Hove saddle alongside an animated `Φ/Φ₀` magnetic-flux scan through the `q ≤ 34` Hofstadter fractal spectrum.
+3. **Aerodynamic Vortex Lift Dark↔Paper Split Wipe** — Potential flow & RK4 Lagrangian tracers around a Joukowsky lifting airfoil plus a nonlinear pendulum phase portrait rendered with a live diagonal **Dark Cinema ↔ Lecture & Print Paper** split wipe.
+4. **Quantum Crossover & Live SymPy Residual Audit** — Degenerate Fermi-Dirac / Bose-Einstein crossover and 3D Maxwell-Boltzmann speed shell coupled with a real-time `SymPy` symbolic residual verification panel (`||R|| = 0`).
+
+![Aerodynamic Vortex Lift Dark↔Paper Split Wipe](assets/dual_mode_wipe_preview.png)
+
+![Quantum Crossover & Live SymPy Residual Audit](assets/quantum_sympy_audit_preview.png)
+
+---
+
 ## Free Runnable Sample: Damped Driven Duffing Phase Portrait & Resonance
 
 [`examples/teaser_harmonic_phase.py`](examples/teaser_harmonic_phase.py) runs a pure-NumPy 4th-order Runge-Kutta (`RK4`) chirp integration comparing a **hardening Duffing oscillator** against a linear Lorentzian reference, overlaid on closed-form **Harmonic Balance** bistable resonance branches and fold-over jump dynamics.
