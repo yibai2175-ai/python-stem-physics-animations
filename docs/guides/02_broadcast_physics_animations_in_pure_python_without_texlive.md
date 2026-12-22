@@ -284,10 +284,10 @@ Combining pre-baked backdrops, cached `cm` math sprites, and direct raw RGBA pip
 
 Explore these rendering patterns live in the browser or reuse our production-tested source scripts:
 
-- **Interactive Browser Simulator & LaTeX Lab:** Test Photonic Time-Reflection, Joukowsky Vortex Lift, and Dark/Paper theme toggles in real time at **[`/lab`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab)**.
+- **Interactive 24-Model Browser Simulator & LaTeX Lab:** Test Photonic Time-Reflection, Joukowsky Vortex Lift, and Dark/Paper theme toggles in real time at **[`/lab#lab-featured-strip`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip)** (with `?model=` permalinks).
 - **Watch the 1080p Production Reel:** See all 4 broadcast scenes (including Hofstadter Butterfly fractals and Lindblad decoherence) at **[`/showcase`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)**.
 - **Clone the Free MIT Teaser Repo:** **[`github.com/yibai2175-ai/python-stem-physics-animations`](https://github.com/yibai2175-ai/python-stem-physics-animations)** (`examples/teaser_harmonic_phase.py` renders a full Duffing phase-portrait animation out of the box).
-- **Pack 01 — STEM Visual Explainer Kit v1.0 ($19 with code `EARLY19`, reg. $29):** 5 parametric pure-Python STEM scenes with dual `16:9` + `9:16` presets and Dark/Paper palettes on **[Gumroad](https://yibai4.gumroad.com/l/zndgil)**.
-- **All-Access Creator Bundle ($45 with code `BUNDLE45`):** Unlock the complete Yibai Studio collection across STEM animations, SymPy verification, visual algorithms, and curriculum/deck kits on **[Yibai Studio Storefront](https://yibai4.gumroad.com)** and **[`/showcase`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)** (verify orders instantaneously at `/claim`).
+- **Pack 01 `v4.0` — STEM Visual Explainer Kit ($19 with code `EARLY19`, reg. $29):** Parametric pure-Python STEM scenes with dual `16:9` + `9:16` presets and Dark/Paper palettes on **[Gumroad](https://yibai4.gumroad.com/l/zndgil)**.
+- **Bundle `v6.4 Master` (`438` entries, `$135 → $45 w/ BUNDLE45`):** Unlock the complete Yibai Studio collection across Packs 01–05 `v4.0`, Pack 06 `v6.0`, STEM animations, SymPy verification, visual algorithms, and curriculum/deck kits on **[Gumroad (`hrtmnw`)](https://yibai4.gumroad.com/l/hrtmnw)** and **[`/showcase`](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)** (verify orders instantaneously at `/claim`).
 
 For custom 48-hour equation-driven animation commissions or curriculum collaborations, reach **Yibai Studio** at `yibai2175@gmail.com`.
