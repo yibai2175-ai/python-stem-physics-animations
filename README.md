@@ -168,6 +168,18 @@ Every Gumroad purchase includes instant automated ZIP delivery or custom brief s
 
 ---
 
+## Live 24-Model Interactive Physics Lab & STEM Kits
+
+Explore 24 deterministic, browser-native 60fps physics and math simulations (zero install, dark cinema & lecture paper themes, `1920x1080` PNG & WebM export) alongside our production STEM kits:
+
+| Resource | Link |
+| :--- | :--- |
+| **Live 24-Model Interactive Physics Lab (`/lab`)** | [actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab) |
+| **Live 1080p Showcase (`/showcase`)** | [actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase) |
+| **All-Access STEM & MCP Mega-Bundle (Packs 01-06)** | [yibai4.gumroad.com/l/hrtmnw](https://yibai4.gumroad.com/l/hrtmnw) |
+
+---
+
 ## License & Support
 
 - **Free Teasers, Engineering Guides & Repo Templates:** MIT License ([`LICENSE`](LICENSE))
