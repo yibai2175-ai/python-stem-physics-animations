@@ -1,5 +1,8 @@
 # Pure-Python STEM Physics & Math Animations
 
+[![CI](https://github.com/yibai2175-ai/python-stem-physics-animations/actions/workflows/ci.yml/badge.svg)](https://github.com/yibai2175-ai/python-stem-physics-animations/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Equation-accurate **1080p scientific animations** (`16:9` widescreen & `9:16` Shorts/Reels) and **SymPy symbolic physics verification** suites by **Yibai Studio** — built in pure Python (`NumPy`, `SciPy`, `Matplotlib`, `SymPy`, `Pillow`) with **zero LaTeX / TeXLive installation required**.
 
 - **Interactive 16-Model 60fps Sandbox (`v4.5`) & LaTeX Drift Linter:** https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab
@@ -9,6 +12,16 @@ Equation-accurate **1080p scientific animations** (`16:9` widescreen & `9:16` Sh
 - **Ecosystem:** **10 MIT open-source repos** · **16-model `/lab v4.5`** · **Free Starter `v3.0`** · **Pack 01 `v2.0` (`EARLY19`)** · **Mega-Bundle `v4.0` (`BUNDLE45`)**
 
 ![STEM Physics Preview](assets/stem_physics_preview.gif)
+
+---
+
+## Visual Preview & Case Study
+
+![Broadcast-Grade Physics Animations in Pure Python Without TeXLive](https://yibai2175-ai.github.io/assets/devto/fig_5306140.png)
+
+![Elliptic Curve Group Law and Hofstadter Butterfly Fractal Spectrum in Pure Python](https://yibai2175-ai.github.io/assets/devto/fig_5331726.png)
+
+> **See this verification & visual pipeline in production:** [SymPy-Verified STEM Physics Explainer Reel Case Study](https://yibai2175-ai.github.io/case-studies/stem-physics-explainer-reel/)
 
 ---
 
