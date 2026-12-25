@@ -7,10 +7,10 @@ Equation-accurate **1080p scientific animations** (`16:9` widescreen & `9:16` Sh
 
 - **Interactive 24-Model 60fps Sandbox (`/lab v6.5`):** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/lab#lab-featured-strip) *(Dark Cinema / Lecture Paper toggle, `#lab-featured-strip` & `?model=` permalinks, one-click governing LaTeX equation copy, 8-check LaTeX Drift Linter, `1920x1080` PNG/WebM export)*
 - **30/30 EN/JP Free Browser Tools (`60` localized pages, `135` sitemap routes, `60/60` reciprocal `hreflang`):** [EN `/tools/`](https://yibai2175-ai.github.io/tools/) · [&#26085;&#26412;&#35486; `/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/)
-- **Live MCP Playground (`actionbridge-mcp` `v2.2.0` — `22` live read-only `/mcp` tools, `44` presets, `5,883` tok / `95/100 PASS`, `BURIED_NORMATIVE_CONSTRAINT`, `HTTPS_DOWNGRADE_REDIRECT`, `BROWSER_ORIGIN_BLOCKED`):** [Dogfood Audit (`?tool=audit_mcp_token_budget&preset=dogfood`)](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground?tool=audit_mcp_token_budget&preset=dogfood) · [Glama MCP Connector (`TDQS 4.2/5.0`)](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp)
+- **Live MCP Playground (`actionbridge-mcp` — live Cloud Run `actionbridge-mcp-00077-zzk` at `ec59d9c`: `608/608`, `53` suites; GitHub `main` `624a175`: `632/632`, `55` suites, CI `51841799372`):** `22` live read-only `/mcp` tools, `44` presets, `5,883` tok / `95/100 PASS` — [Dogfood Audit (`?tool=audit_mcp_token_budget&preset=dogfood`)](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground?tool=audit_mcp_token_budget&preset=dogfood) · [Glama MCP Connector (`TDQS 4.2/5.0`)](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp)
 - **1080p Video Showcase:** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/showcase)
 - **Self-Serve Order Claim Portal:** [actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/claim)
-- **Ecosystem:** **MIT Verification & STEM Repos** (`14/14` Flagship CLIs with `--markdown` PR gates) · **`24`-model `/lab v6.5`** · **`30/30` EN/JP tools (`60` pages)** · **`22` `/mcp` tools (`5,883` tok / `95/100 PASS`)** · **`All-Access Bundle v5.0 (Packs 01-06)` (`341` entries, `$135 → $45 w/ BUNDLE45`, reg. `$59`)**
+- **Ecosystem:** **MIT Verification & STEM Repos** (`stem-animation-qa-cli@ebbe3e4`, CI `51859038538`, `46/46`; `14/14` Flagship CLIs with `--markdown` PR gates) · **`24`-model `/lab v6.5`** · **`30/30` EN/JP tools (`60` pages)** · **`22` `/mcp` tools (`5,883` tok / `95/100 PASS`)** · **`All-Access Bundle v6.5 (Packs 01-06)` (`$135 → $45 w/ BUNDLE45`, reg. `$59`)**
 
 ![STEM Physics Preview](assets/stem_physics_preview.gif)
 
@@ -43,7 +43,7 @@ Experiment live at **60fps** in **Dark Cinema** or **Lecture Paper** mode, jump 
 
 - **[Physics LaTeX Checker Guide](https://yibai2175-ai.github.io/physics-latex-checker/)** — deterministic LaTeX symbol-drift linting & SymPy residual zeroing (`||R|| = 0`).
 - **[Python Physics Animations Guide](https://yibai2175-ai.github.io/python-physics-animations/)** — zero-TeXLive 1080p rendering with Computer Modern `mathtext`, neon bloom & `ffmpeg` piping.
-- **[Spring 2027 STEM Lecture Kit](https://yibai2175-ai.github.io/spring-2027-stem-lecture-kit/)** — faculty & TA course-prep workflow combining 24-model `/lab v6.5`, Packs 01–06, and **All-Access Bundle `v5.0` (Packs 01–06)** (`341` entries / `338` files, `$135 → $45 w/ BUNDLE45`, `67% OFF`, reg. `$59`).
+- **[Spring 2027 STEM Lecture Kit](https://yibai2175-ai.github.io/spring-2027-stem-lecture-kit/)** — faculty & TA course-prep workflow combining 24-model `/lab v6.5`, Packs 01–06, and **All-Access Bundle `v6.5` (Packs 01–06)** (`$135 → $45 w/ BUNDLE45`, `67% OFF`, reg. `$59`).
 - **Dev.to Deep-Dives:**
   - [1080p Physics Animations in Pure Python Without TeXLive](https://dev.to/yibai2175/broadcast-grade-physics-animations-in-pure-python-without-texlive-bloom-computer-modern-32p7) · [`docs/guides/02_broadcast_physics_animations_in_pure_python_without_texlive.md`](docs/guides/02_broadcast_physics_animations_in_pure_python_without_texlive.md)
   - [Catching LLM Physics Hallucinations with SymPy Symbolic Residuals](https://dev.to/yibai2175/catching-llm-physics-hallucinations-with-sympy-symbolic-residuals-and-deterministic-latex-linting-3oaa) · [`docs/guides/03_catching_llm_physics_hallucinations_with_sympy_symbolic_residuals.md`](docs/guides/03_catching_llm_physics_hallucinations_with_sympy_symbolic_residuals.md)
@@ -98,8 +98,8 @@ git clone https://github.com/yibai2175-ai/python-stem-physics-animations
 cd python-stem-physics-animations
 pip install -r requirements.txt
 
-# Run all 14 deterministic physics & repo-integrity tests
-MPLBACKEND=Agg python3 -W error::RuntimeWarning -m unittest discover -s tests -v
+# Run all 25 deterministic physics, boundary, metadata & repo-integrity tests (zero warnings)
+MPLBACKEND=Agg python3 -W error -m unittest discover -s tests -v
 
 # Render the 1920x1080 Dark Cinema teasers (0 RuntimeWarnings)
 python3 -W error::RuntimeWarning examples/double_pendulum_chaos.py
@@ -136,10 +136,10 @@ Flagship STEM verification CLIs (all emit **`--markdown` shields.io PR gates** a
 
 - **[`physics-latex-referee`](https://github.com/yibai2175-ai/physics-latex-referee)** — 9-check deterministic 3-state (`VERIFIED` / `REFUTED` / `UNDECIDED`) physics LaTeX linter & auto-fixer CLI.
 - **[`sympy-physics-verifier`](https://github.com/yibai2175-ai/sympy-physics-verifier)** — symbolic verifier for SI dimensions, 1D SSH winding, Lindblad CPTP & Mohr/Euler buckling.
-- **[`stem-animation-qa-cli`](https://github.com/yibai2175-ai/stem-animation-qa-cli)** — 5-module QA CLI for LaTeX mathtext, `16:9`/`9:16` safe zones, audio dBFS & glyph checks.
+- **[`stem-animation-qa-cli`](https://github.com/yibai2175-ai/stem-animation-qa-cli)** (`@ebbe3e4`, CI `51859038538`, `46/46`) — 5-module QA CLI for LaTeX mathtext, `16:9`/`9:16` safe zones, audio dBFS & glyph checks.
 - **More STEM & LaTeX Repos:** [`visual-algorithms-python`](https://github.com/yibai2175-ai/visual-algorithms-python) · [`arxiv-latex-preflight`](https://github.com/yibai2175-ai/arxiv-latex-preflight) · [`latex-si-units-auditor`](https://github.com/yibai2175-ai/latex-si-units-auditor) · [`bibtex-citation-auditor`](https://github.com/yibai2175-ai/bibtex-citation-auditor)
 - **ActionBridge MCP & OAuth 2.1 Repos:** [`actionbridge-mcp`](https://github.com/yibai2175-ai/actionbridge-mcp) · [`mcp-oauth21-starter`](https://github.com/yibai2175-ai/mcp-oauth21-starter) · [`mcp-rfc9728-probe`](https://github.com/yibai2175-ai/mcp-rfc9728-probe) · [`mcp-security-audit`](https://github.com/yibai2175-ai/mcp-security-audit) · [`openapi-to-mcp-ts`](https://github.com/yibai2175-ai/openapi-to-mcp-ts) · [All Open-Source Repos](https://github.com/yibai2175-ai)
-- **`30/30` EN/JP Free Browser Tools (`60` localized pages, `135` sitemap routes) & `22` Live `/mcp` Tools (`44` presets, `5,883` tok / `95/100 PASS`, `BURIED_NORMATIVE_CONSTRAINT`, `HTTPS_DOWNGRADE_REDIRECT`, `BROWSER_ORIGIN_BLOCKED`):** [EN `/tools/`](https://yibai2175-ai.github.io/tools/) · [&#26085;&#26412;&#35486; `/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/) · [Dogfood Audit](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground?tool=audit_mcp_token_budget&preset=dogfood) · [Glama MCP Connector (`TDQS 4.2/5.0`)](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp) (incl. Fresnel & QHO calculator, Physics LaTeX Checker, SI Units Checker, BibTeX Auditor, arXiv Preflight & MCP Readiness Scorecard)
+- **`30/30` EN/JP Free Browser Tools (`60` localized pages, `135` sitemap routes) & `22` Live `/mcp` Tools (`44` presets, `5,883` tok / `95/100 PASS` — live Cloud Run `actionbridge-mcp-00077-zzk` at `ec59d9c`: `608/608`, `53` suites; GitHub `main` `624a175`: `632/632`, `55` suites, CI `51841799372`):** [EN `/tools/`](https://yibai2175-ai.github.io/tools/) · [&#26085;&#26412;&#35486; `/jp/tools/`](https://yibai2175-ai.github.io/jp/tools/) · [Dogfood Audit](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground?tool=audit_mcp_token_budget&preset=dogfood) · [Glama MCP Connector (`TDQS 4.2/5.0`)](https://glama.ai/mcp/connectors/io.github.yibai2175-ai/actionbridge-mcp) (incl. Fresnel & QHO calculator, Physics LaTeX Checker, SI Units Checker, BibTeX Auditor, arXiv Preflight & MCP Readiness Scorecard)
 
 ---
 
@@ -156,7 +156,7 @@ Every Gumroad purchase includes instant automated ZIP delivery through the self-
 | **Pack 04 `v2.0` — AP/IB/Olympiad Math & Physics Kit** | 6 Spring 2027 `.tex` workbooks, compiled PDFs, rubrics & Python sims | **`$14` w/ `CALC14`** *(reg. `$19`)* | **[Get Pack 04](https://yibai4.gumroad.com/l/evgdqu)** |
 | **Pack 05 `v2.0` — Dual-Theme Motion PPTX Pack** | Two 10-slide decks (Ivory + Obsidian, `232` native F5 animations) | **`$9` w/ `DECK9`** *(reg. `$15`)* | **[Get Pack 05](https://yibai4.gumroad.com/l/gngmvv)** |
 | **Pack 06 `v6.0` — Production MCP & OAuth 2.1 Server Kit** | 22 Node 22 + Cloudflare Worker OAuth 2.1 MCP templates / 66 tools | **`$19` w/ `MCP19`** *(reg. `$29`)* | **[Get Pack 06](https://yibai4.gumroad.com/l/wzhtph)** |
-| **All-Access Bundle `v5.0` (Packs 01–06)** | `341` entries (`338` files across Packs 01–06: all STEM suites + Pack 06 `v6.0` MCP templates; `$135` individual value) | **`$45` w/ `BUNDLE45`** *(`67% OFF`, reg. `$59`)* | **[Get All-Access Bundle `v5.0`](https://yibai4.gumroad.com/l/hrtmnw)** |
+| **All-Access Bundle `v6.5` (Packs 01–06)** | Packs 01–06: all STEM suites + Pack 06 `v6.0` MCP templates (`$135` individual value) | **`$45` w/ `BUNDLE45`** *(`67% OFF`, reg. `$59`)* | **[Get All-Access Bundle `v6.5`](https://yibai4.gumroad.com/l/hrtmnw)** |
 | **48h Done-For-You MCP Migration Sprint** | End-to-end Custom GPT / Gemini Gem -> RFC 9728 OAuth 2.1 MCP migration | **`$149`** fixed | **[Book Sprint](https://yibai4.gumroad.com/l/tzjabr)** |
 
 ---
