@@ -369,7 +369,7 @@ def render_preview(output_path: Path, t_max: float = 16.0, dt: float = 0.002, dt
     # --- Footer Strip ---
     fig.text(
         0.055, 0.030,
-        "Live 16-Model Lab v4.5: /lab?model=double_pendulum   |   Free Starter v3.0: yibai4.gumroad.com/l/adsbb",
+        "Live 24-Model Lab v6.5: /lab?model=double_pendulum   |   Free Starter Pack: yibai4.gumroad.com/l/adsbb",
         fontsize=9.4, color=TEXT_MUTED,
     )
     fig.text(

@@ -282,7 +282,7 @@ def render_preview(output_path: Path, t_max: float = 32.0, dt: float = 0.005, de
     # --- Footer Strip ---
     fig.text(
         0.055, 0.030,
-        "Live 16-Model Lab v4.5: /lab?model=lorenz_attractor   |   Mega-Bundle v4.0 (BUNDLE45): yibai4.gumroad.com/l/hrtmnw",
+        "Live 24-Model Lab v6.5: /lab?model=lorenz_attractor   |   All-Access Bundle v5.0 (BUNDLE45): yibai4.gumroad.com/l/hrtmnw",
         fontsize=9.4, color=TEXT_MUTED,
     )
     fig.text(
